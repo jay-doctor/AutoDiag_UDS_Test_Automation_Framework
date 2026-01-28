@@ -1,6 +1,6 @@
 # AutoDiag – UDS Test Automation Framework
 
-## Short CV Description (Copy–Paste Ready)
+## Short CV Description
 
 Python‑based UDS / ECU Test Automation Framework built on top of a virtual automotive ECU. The project implements automated validation of diagnostic and programming workflows over CAN, including positive and negative test cases with PASS/FAIL reporting. Designed to mimic OEM‑style ECU testing tools (e.g., CANoe / ECU‑TEST), demonstrating strong skills in automotive diagnostics, test automation, protocol validation, and system‑level thinking.
 
