@@ -1,16 +1,9 @@
 # AutoDiag – UDS Test Automation Framework
-
-## Short CV Description
-
-Python‑based UDS / ECU Test Automation Framework built on top of a virtual automotive ECU. The project implements automated validation of diagnostic and programming workflows over CAN, including positive and negative test cases with PASS/FAIL reporting. Designed to mimic OEM‑style ECU testing tools (e.g., CANoe / ECU‑TEST), demonstrating strong skills in automotive diagnostics, test automation, protocol validation, and system‑level thinking.
-
----
-
 ## Project Introduction
 
-This project is a **test automation layer** built on top of the previously completed project **AutoDiag – Virtual ECU Diagnostics & Programming Framework**.
+The project implements automated validation of diagnostic and programming workflows over CAN, including positive and negative test cases with PASS/FAIL reporting. Designed to mimic OEM‑style ECU testing tools (e.g., CANoe / ECU‑TEST), demonstrating strong skills in automotive diagnostics, test automation, protocol validation, and system‑level thinking.
 
-While the original AutoDiag project focuses on **ECU behavior and UDS service implementation**, this project focuses on **testing and validating that ECU behavior**, exactly as done by automotive OEMs and Tier‑1 suppliers.
+This project focuses on **testing and validating that ECU behavior**, exactly as done by automotive OEMs and Tier‑1 suppliers.
 
 The framework simulates a **Tester ↔ ECU interaction over CAN**, executes structured test cases sequentially, validates responses, and reports PASS / FAIL results.
 
@@ -54,7 +47,7 @@ The ECU state persists across test cases, just like a real ECU session.
 
 ## Folder Structure
 
-### Core ECU & Support Layer (from previous AutoDiag project)
+### Core ECU & Support Layer
 
 * `ecu_diag_simulator.py`
   Virtual ECU implementation containing UDS diagnostics and programming state machine logic.
@@ -207,19 +200,6 @@ PASS means **expected behavior occurred**, even for negative responses.
 * State‑based validation
 * CAN communication
 * OEM‑style validation logic
-
----
-
-## Relationship to Previous Project
-
-This project is a **stacked extension** of:
-
-> AutoDiag – Virtual ECU Diagnostics & Programming Framework
-
-* Original project → ECU behavior
-* This project → ECU validation & testing
-
-Both projects together represent **product + validation**, exactly how real automotive software is developed.
 
 ---
 
